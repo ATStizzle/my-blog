@@ -200,5 +200,14 @@
     "headline": "Bought a used car with dark tint?",
     "file": "stories/2026-12-13.jpg",
     "media_id": "18128596477934485"
+  },
+  {
+    "date": "2026-12-14",
+    "type": "graphic",
+    "topic": "Dealing with tint tickets (start before a stop forces the issue; from 'Pulled Over for Tint in NYC?' post)",
+    "headline": "Don't wait until you're at the curb",
+    "file": "stories/2026-12-14.jpg",
+    "media_id": "18043740857893862",
+    "note": "First create_story call failed (media not found); succeeded on one retry"
   }
 ]
