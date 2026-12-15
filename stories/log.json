@@ -209,5 +209,13 @@
     "file": "stories/2026-12-14.jpg",
     "media_id": "18043740857893862",
     "note": "First create_story call failed (media not found); succeeded on one retry"
+  },
+  {
+    "date": "2026-12-15",
+    "type": "graphic",
+    "topic": "Do you qualify? (company car drivers; eligibility rooted in medical need, employer approval for tint; from 'Can You Get One for a Company Car?' post)",
+    "headline": "Drive a company car? You may still qualify",
+    "file": "stories/2026-12-15.jpg",
+    "media_id": "18477063235188247"
   }
 ]
