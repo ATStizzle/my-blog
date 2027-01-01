@@ -345,5 +345,13 @@
     "headline": "Your windshield has its own tint rule",
     "file": "stories/2026-12-31.jpg",
     "media_id": "18466832242121348"
+  },
+  {
+    "date": "2027-01-01",
+    "type": "graphic",
+    "topic": "Passing NYS inspection with an exemption (tint darker than the legal limit fails without documentation; driver must remove tint or bring proof of exemption before a passing certificate; from 'Tinted Windows and NY State Inspections: Passing Every Time' post)",
+    "headline": "Failed inspection over tint? Know your options",
+    "file": "stories/2027-01-01.jpg",
+    "media_id": "17934655161440701"
   }
 ]
